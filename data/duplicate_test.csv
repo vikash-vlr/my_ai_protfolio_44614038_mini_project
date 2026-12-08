@@ -1,0 +1,4 @@
+commit_hash,author,date,message,files_changed,release_tag
+abc123,John,2026-12-01,Added login feature,2,v1.3.0
+abc123,John,2026-12-02,Added login feature again,3,v1.3.0
+def456,David,2026-12-03,Fixed login bug,1,v1.3.0
